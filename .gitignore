@@ -1,0 +1,10 @@
+# Generated Folder by Quartus Prime.
+db/
+incremental_db/
+output_files/
+simulation/
+
+# Generated Files by Quartus Prime.
+*.bak
+*.qsf
+*.qpf
